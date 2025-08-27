@@ -1,0 +1,513 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <title>www.porsche.com</title>
+        <!-- Required meta tags -->
+        <meta charset="utf-8" />
+        <meta
+            name="viewport"
+            content="width=device-width, initial-scale=1, shrink-to-fit=no"
+        />
+
+        <!-- Bootstrap CSS v5.2.1 -->
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+            rel="stylesheet"
+            integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN"
+            crossorigin="anonymous"
+        />
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    </head>
+    <script>
+       alert('CLICK OK ,THEN ENTER THE PORSCHE WORLD')
+    </script>
+    <style>
+    .card{
+      background-color: rgb(111, 111, 111);
+      color: white;
+      text-align: right;
+    }
+    .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center; 
+  flex-wrap: wrap;     
+  gap: 30px;
+  text-align: left;
+}
+
+.left, .right {
+  flex: 1;
+  min-width: 250px;
+}
+
+.center-img {
+  flex: 1;
+  text-align: center;
+  padding: 30px;
+}
+
+.center-img img {
+  max-width: 100%;
+  height: auto;
+}
+
+.feature {
+  margin-bottom: 30px;
+}
+
+.feature i {
+  font-size: 24px;
+  color: #060606;
+  margin-right: 10px;
+}
+
+.feature p {
+  margin: 10px 0 0 34px;
+  color: #000000;
+}
+.contact-section {
+  color: white;
+  background-image: url(grunge-black-concrete-textured-background.jpg );
+  padding: 50px 20px;
+  font-family: Arial, sans-serif;
+}
+
+.contact-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap; 
+  gap: 40px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.contact-left {
+  flex: 1;
+  min-width: 280px;
+}
+
+.contact-left h2 {
+  font-size: 60px;
+  margin-bottom: 20px;
+}
+.social-icons {
+  margin: 20px ;
+  font-size: 24px;
+}
+.contact-left p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: white;
+}
+
+.contact-right {
+  flex: 1;
+  min-width: 280px;
+}
+
+.info-block {
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.info-block i {
+  font-size: 40px;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.info-block h3 {
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.info-block p {
+  color: #fff;
+  font-size: 16px;
+}
+
+
+    </style>
+    <body>
+        <nav class="navbar navbar-expand-lg navbar-light bg-secondary">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#" style="color: white;"><span style="font-size: 40px;font-family: monospace;">PORSCHE</span></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon " ></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="http://127.0.0.1:5500/miniproject.html" style="color: white;">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="https://www.google.com/search?sca_esv=ba24c2d2484ecd3d&rlz=1C1GCEA_enIN1159IN1175&sxsrf=AE3TifOk45sIYOjyVSX8RGD5iYmnjzereA:1756333620815&udm=28&fbs=AIIjpHxU7SXXniUZfeShr2fp4giZ1Y6MJ25_tmWITc7uy4KIeioyp3OhN11EY0n5qfq-zEMZldv_eRjZ2XLYc5GnVnMEIxC4WQfoNDH7FwchyAayyomVtyMIlwCjX48LT0TrXSNU5mLhW4DIlZIt3-gwG8mMeXC-Y0JFzx5GBuU59za0o5XLXRovSVas40d3y4gTUxobLZ8-C-h3aNfCXmcENPvCZqzMdA&q=PORSCHE+PAGES&ved=1t:220175&ictx=111&biw=1280&bih=585&dpr=1.5" style="color: white;">Shopping</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="https://www.porsche.com/international/models/911/" style="color: white;">Models</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link " href="https://www.google.com/finance/?sca_esv=ba24c2d2484ecd3d&rlz=1C1GCEA_enIN1159IN1175&biw=1280&bih=585&output=search&source=lnms&fbs=AIIjpHxU7SXXniUZfeShr2fp4giZ1Y6MJ25_tmWITc7uy4KIeioyp3OhN11EY0n5qfq-zEMZldv_eRjZ2XLYc5GnVnMEIxC4WQfoNDH7FwchyAayyomVtyMIlwCjX48LT0TrXSN7Bw64OgPcOOfZdya9oD03ibIjSIwd7B967E-sbFFLT48WC-aSHZAf8jsaQKR88iy6hVL4EocqozMAxdXo8yT47Mzd_g&ved=1t:200715&ictx=111" style="color: white;">Finance</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false" style="color: white;">
+            More
+          </a>
+          <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+            <li><a class="dropdown-item" href="#">Models</a></li>
+            <li><a class="dropdown-item" href="#">features</a></li>
+          </ul>
+        </li>
+      </ul>
+      <form class="d-flex">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+<div class="card bg-dark text-white">
+  <img src="911back.jpg" class="card-img" alt="Porsche 911">
+  <div class="card-img-overlay d-flex flex-column justify-content-center text-center">
+    <h1 class="card-title display-3 fw-bold">PORSCHE</h1><br> <br>
+    <p class="card-text lead">
+      The 911 is a motorsports derived car. It's one of the only cars you can take to the track
+    </p>
+
+    <!-- Centered Button -->
+    <div class="mt-4">
+      <button class="btn btn-primary px-4 py-2" 
+              type="button" 
+              data-bs-toggle="offcanvas" 
+              data-bs-target="#offcanvasRight" 
+              aria-controls="offcanvasRight">
+        About More
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- Offcanvas (Right Side) -->
+<div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasRight" aria-labelledby="offcanvasRightLabel">
+  <div class="offcanvas-header">
+    <h2 id="offcanvasRightLabel" style="font-weight: bold;">History</h2>
+    <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+  </div>
+  <div class="offcanvas-body" style="background-color: rgb(173, 161, 161);">
+     <ul>
+      <h4>Founding and Early Years(1931-1948)</h4>
+      <li>1931: Ferdinand Porsche, an Austrian automotive engineer, 
+        founded Dr. Ing. h.c. F. Porsche GmbH in Stuttgart, Germany. 
+        Initially, the company did design and consulting work for other carmakers.</li>
+        <li>1934: Commissioned by the German government, 
+          Ferdinand Porsche developed the Volkswagen Beetle, 
+          which became one of the most successful cars in history.</li>
+        <li>During WWII, Porsche worked on military vehicles, 
+          including the Kübelwagen and prototypes of tanks.</li>
+     </ul>
+      <ul>
+        <h4>Birth of the Porsche Brand (1948-1960s)</h4>
+           <li>1948: The first car to bear the Porsche name, 
+            the Porsche 356, was built by Ferdinand’s son Ferry
+             Porsche in Austria. It was lightweight, rear-engine,
+              and offered agile performance.</li>
+            <li>1951: Porsche achieved its first big 
+              motorsport win at Le Mans (class victory),
+             marking the beginning of a strong racing heritage.</li>
+            <li>1964: The legendary Porsche 911 was introduced, designed
+               by Ferdinand "Butzi" Porsche (Ferry’s son).
+                With its rear-mounted flat-six engine and timeless 
+                design, it became the brand’s icon.</li>
+      </ul>
+       <ul>
+        <h4>Expansion and Racing Success (1970s–1980s)</h4>
+           <li>1970–71: Porsche dominated endurance racing with 
+            the 917, securing overall victories at Le Mans.</li>
+          <li>1972: The company restructured into Porsche AG,
+             separating the family from direct management.</li>
+          <li>Motorsport success continued in rallying and endurance races.</li>
+       </ul>
+       <ul>
+         <h4>Modernization and Challenges (1990s)</h4>
+         <li>1990s: Financial difficulties forced Porsche to rethink its strategy.
+           The Boxster (1996), a mid-engine roadster, became a turning point with strong sales.</li>
+         <li>1998: Ferdinand "Ferry" Porsche passed away. The same year, 
+          the air-cooled 911 ended production, replaced by the water-cooled 996 generation.</li>
+       </ul>
+        <ul>
+          <h4>Diversification and Growth (2000s–2010s)</h4>
+            <li>2002: Launch of the Cayenne SUV, initially 
+              controversial but hugely successful, transforming Porsche’s finances.</li>
+            <li>2009: The four-door Panamera was introduced, expanding Porsche into the luxury sedan segment.</li>
+            <li>Porsche also began experimenting with hybrid technology in motorsports and road cars.</li>
+        </ul> 
+        <ul>
+           <h4>Electric Future and Today (2020s)</h4>
+           <li>2019: Porsche launched the Taycan,
+             its first fully electric sports car, showcasing advanced EV technology and performance.</li>
+            <li>Porsche continues to dominate motorsport, especially with endurance racing and Formula E involvement.</li>
+            <li>The brand remains independent but is part of the Volkswagen Group since 2012.</li>
+        </ul>
+        <ul>
+           <h4>Porsche Legacy</h4>
+           <p>Porsche has grown from a small engineering office into one of 
+            the most prestigious car manufacturers in the world. Its DNA is built on:</p>
+            <li>Timeless design (especially the 911).</li>
+            <li>Engineering innovation (air-cooled to electric).</li>
+            <li>Motorsport dominance (more than 30,000 race wins).</li>
+            <li>Luxury and performance blended uniquely.</li>
+        </ul>
+  </div>
+</div>
+
+<div class="card" style="max-width: 1270px;">
+  <div class="row g-0">
+    <div class="col-md-4">
+      <img src="porsche.webp" class="img-fluid rounded-start" alt="..." style="padding: 20px;">
+    </div>
+    <div class="col-md-8">
+      <div class="card-body">
+        <h3 class="card-title" style="margin-right: 50px; margin-top: 30px; font-weight: bold;" >A Timeless Icon of Performance and Design</h3>
+        <p class="card-text" style="padding: 50px;">The Porsche 911 is a legendary sports car that blends 
+          timeless design with cutting-edge performance. First introduced in 1964, it has retained its iconic
+           silhouette with a sloping roofline, wide stance, and distinctive round headlights, making it 
+           instantly recognizable across generations. The car is powered by a rear-mounted flat-six 
+           engine, a hallmark of the 911, delivering thrilling performance that ranges from 
+           smooth everyday driving in the Carrera models to supercar-level speed in the Turbo
+            and GT3 versions.</p>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="cardone" style="max-width: 1270px;background-color: rgb(160, 160, 160);">
+  <div class="row g-0">
+    <div class="col-md-8">
+      <div class="card-body">
+        <h3 class="card-title" style="margin-left: 50px; margin-top: 30px; font-weight: bold;">Overview</h3>
+        <p class="card-text" style="padding: 50px;">
+          The Porsche 911 is an iconic sports car that has stood the test of time, admired for its signature design, 
+          engineering excellence, and thrilling performance. Since its debut in 1964, it has evolved with modern
+           technology while retaining its instantly recognizable shape and rear-mounted flat-six engine <br><br>
+          Known for its balance, precision handling, and powerful acceleration, the 911 offers an unmatched driving 
+          experience, whether on city roads, highways, or racetracks. Its interior blends luxury with practicality,
+           featuring a driver-focused cockpit, advanced digital systems, and premium materials. Representing a perfect mix of style, heritage, and innovation, 
+          the Porsche 911 continues to be a symbol of performance and prestige worldwide.
+        </p>
+        <button  type="button" class="btn btn-outline-secondary" style="margin-left:50px;margin-bottom: 30px;">read more</button>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <img src="911white.jpg" class="img-fluid rounded-end" alt="..." style="padding: 30px;margin-top: 80px;">
+    </div>
+  </div>
+</div>
+
+    <div class="container-fluid">
+  <div class="row text-white text-center">
+    <div class="col-md-3 p-0">
+      <img src="backlamp.jpg" class="img-fluid w-100 h-100" alt="Car Interior">
+    </div>
+    <div class="col-md-3 p-0">
+      <img src="emblom.jpg" class="img-fluid w-100 h-100" alt="Car Exterior">
+    </div>
+    <div class="col-md-3 d-flex flex-column justify-content-center align-items-center p-4 bg-info"
+    style="background: url(wheel.jpg);opacity: 70%;">
+      <h4 style="font-weight: bold;">Rankings & Research</h4>
+      <p class="small">
+        The Porsche 993 is considered by 
+        many to be peak 911. It has the 
+        classic looks, small dimensions 
+        and air-cooled engine of the original
+        car, combined with modern technology 
+        like twin-turbocharging and multi-link
+        rear suspension that finally tamed the 
+        911's wayward handling.
+      </p>
+      <a href="#" class="btn btn-light btn-sm" >read more</a>
+    </div>
+    <div class="col-md-3 p-0">
+      <img src="front.jpg" class="img-fluid w-100 h-100" alt="Car Street">
+    </div>
+  </div>
+</div>
+
+    <div class="container">
+  <div class="left">
+    <div class="feature">
+      <i class="bi bi-shield-check"></i>
+      <span class="title">SAFETY</span>
+      <p>Superb amount of standard and <br>available safety features</p>
+    </div><br><br>
+
+    <div class="feature">
+      <i class="bi bi-car-front-fill"></i>
+      <span class="title">HANDLING</span>
+      <p>Smooth ride and handling</p>
+    </div><br><br>
+
+    <div class="feature">
+      <i class="bi bi-star-fill"></i>
+      <span class="title">RATING</span>
+      <p>Excellent towing rating</p>
+    </div><br><br>
+  </div>
+
+  <div class="center-img">
+    <img src="roof.png" alt="Car Image">
+  </div>
+
+  <div class="right">
+    <div class="feature">
+      <i class="bi bi-speedometer2"></i>
+      <span class="title">PERFORMANCE</span>
+      <p>High power and acceleration</p>
+    </div><br><br>
+
+    <div class="feature">
+      <i class="bi bi-fuel-pump"></i>
+      <span class="title">EFFICIENCY</span>
+      <p>Great fuel economy and mileage</p>
+    </div><br><br>
+
+    <div class="feature">
+      <i class="bi bi-heart-fill"></i>
+      <span class="title">COMFORT</span>
+      <p>Luxury seating and premium interior</p>
+    </div><br><br>
+  </div>
+</div>
+
+
+   <div class="card bg-dark text-white">
+  <img src="white.jpg" class="card-img" alt="...">
+  <div class="card-img-overlay">
+    <h4 class="card-title" style="text-align: left;margin-left: 50px;margin-top: 20px;"><b>Driving</b></h4><br>
+    <h6 class="card-title" style="text-align: left; margin-left: 50px;">what is it like on the road?</h6>
+    <p class="card-text" style="text-align: left; margin-left: 50px;">They are reliable and offer an unmatched
+       driving experience. <br> Known for smooth ride quality and incredible shock absorption capability,
+        Porsche cars are completely worth buying. <br> The interior is designed with plush leather 
+        seats and premium-looking metal surfaces for utmost comfort and sophistication.</p>
+  </div>
+</div>
+
+<div class="card-group">
+  <div class="card">
+    <img src="porsche911.png" class="card-img-top" alt="...">
+    <div class="card-body">
+      <h5 class="card-title" style="text-align: left; font-weight: bold;">PORSCHE911</h5>
+       <ul style="text-align: left;">
+        <h5>Specifications</h5>
+            <li>City Mileage : 6kmpl</li>
+            <li>Engine Displacement : 3745 cc</li>
+            <li>Max Power : 6500rpm</li>
+            <li>Seating Capacity : 4</li>
+            <li>Boot Space : 132 Litres</li>
+            <li>Body Type : Coupe</li><br>
+        <h5>Key Featuers</h5>
+            <li>Power Steering</li>
+            <li>Anti-lock Braking System</li>
+            <li>Driver Airbag</li>
+            <li>Automatic Climate Control</li><br>
+          <h4>Rs.2.11 - 4.06 Cr</h4>
+       </ul>
+    </div>
+  </div>
+  <div class="card">
+    <img src="porsche718spyder.png" class="card-img-top" alt="...">
+    <div class="card-body">
+      <h5 class="card-title" style="text-align: left; font-weight: bold;">PORSCHE 718 SPYDER</h5>
+        <ul style="text-align: left;">
+        <h5>Specifications</h5>
+            <li>City Mileage : 9.17kmpl</li>
+            <li>Engine Displacement : 3997 cc</li>
+            <li>Max Power : 8400rpm</li>
+            <li>Seating Capacity : 2</li>
+            <li>Boot Space : 150 Litres</li>
+            <li>Body Type : Coupe</li><br>
+        <h5>Key Featuers</h5>
+            <li>Power Steering</li>
+            <li>Anti-lock Braking System</li>
+            <li>Driver Airbag</li>
+            <li>Automatic Climate Control</li><br>
+          <h4>Rs.1.37 - 2.74 Cr</h4>
+       </ul>
+    </div>
+  </div>
+  <div class="card">
+    <img src="porsche718boxster.png" class="card-img-top" alt="...">
+    <div class="card-body">
+      <h5 class="card-title" style="text-align: left; font-weight: bold;">PORSCHE 718 BOXSTER</h5>
+          <ul style="text-align: left;">
+        <h5>Specifications</h5>
+            <li>City Mileage : 6.9kmpl</li>
+            <li>Engine Displacement : 1988 cc</li>
+            <li>Max Power : 6500rpm</li>
+            <li>Seating Capacity : 2</li>
+            <li>Boot Space : 150 Litres</li>
+            <li>Body Type : Coupe</li><br>
+        <h5>Key Featuers</h5>
+            <li>Power Steering</li>
+            <li>Anti-lock Braking System</li>
+            <li>Driver Airbag</li>
+            <li>Automatic Climate Control</li><br>
+          <h4>Rs. 1.52 Crore</h4>
+       </ul>
+    </div>
+  </div>
+</div>
+
+   <section class="contact-section">
+  <div class="contact-container">
+    <div class="contact-left">
+      <h2>Contact Us</h2>
+
+      <div class="social-icons">
+        <i class="bi bi-facebook" style="margin-right: 30px;"></i>
+        <i class="bi bi-twitter"  style="margin-right: 30px;"></i>
+        <i class="bi bi-instagram"></i>
+      </div><br><br>
+
+      <p>If the values are given as ranges, these do not relate to a single, individual vehicle and do not constitute part of the offer. They are intended solely as a means of comparing different vehicle models and refer to the product portfolio that is available on the German market. Extra features and accessories (attachments, tyre formats etc.) can change relevant vehicle parameters such as weight, rolling resistance and aerodynamics and, in addition to weather and traffic conditions, as well as individual handling, can affect the fuel consumption, energy consumption, CO₂ emissions, range and performance values of a car.
+      </p><br><br>
+       <h4>Branches in India</h4><br>
+        <p>Ahmedabad || Bangalore || Chandigarh || Chennai <br> Delhi || Gurgaon || Kochi || Kolkata || Mumbai || Pune</p>
+    </div>
+
+    <div class="contact-right">
+      <div class="info-block">
+        <i class="bi bi-geo-alt"></i>
+        <h3>Our Address</h3>
+        <p>Zuffenhausen: Production, Sales and <br> Marketing Porscheplatz 170435 Stuttgart, Germany</p>
+      </div>
+      
+      <div class="contact-right">
+         <div class="info-block">
+            <i class="bi bi-phone"></i>
+            <h3>Our Phone</h3>
+            <p>+49 (0) 711/ 911 - 0</p> <br>
+            <i class="bi bi-envelope-at"></i>
+            <p>contact@porsche.de</p><br>
+            <i class="bi bi-envelope-at"></i>
+            <p>customersupport@porsche.com</p>
+         </div>
+      </div>
+    </div>
+  </div>
+</section>
+        <script
+            src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+            integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+            crossorigin="anonymous"
+        ></script>
+
+        <script
+            src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.min.js"
+            integrity="sha384-BBtl+eGJRgqQAUMxJ7pMwbEyER4l1g+O15P+16Ep7Q9Q+zqX6gSbd85u4mG4QzX+"
+            crossorigin="anonymous"
+        ></script>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+    </body>
+</html>
